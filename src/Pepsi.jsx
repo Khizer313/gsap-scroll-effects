@@ -13,24 +13,23 @@ const Pepsi = () => {
         pin: true,
         pinSpacing: false,
         scrub: true,
-        markers: false,
       });
     });
   }, []);
 
   return (
-    <div className="bg-transparent w-full overflow-hidden">
-      <section className="stack-section text-6xl flex items-center justify-center bg-green-400 w-full h-screen">
-        Hello Page 5
+    <div className="bg-transparent w-full overflow-hidden font-mi">
+      <section className="stack-section text-4xl md:text-6xl  font-semibold flex items-center justify-center bg-gradient-to-r from-[#00c9ff] to-[#92fe9d] w-full h-screen">
+        Inspired Motion
       </section>
-      <section className="stack-section text-6xl flex items-center justify-center bg-purple-400 w-full h-screen">
-        Hello Page 6
+      <section className="stack-section text-4xl md:text-6xl  font-semibold flex items-center justify-center bg-gradient-to-r from-[#7F00FF] to-[#E100FF] w-full h-screen">
+        Scroll-Driven Design
       </section>
-      <section className="stack-section text-6xl flex items-center justify-center bg-blue-400 w-full h-screen">
-        Hello Page 7
+      <section className="stack-section text-4xl md:text-6xl  font-semibold flex items-center justify-center bg-gradient-to-r from-[#1CB5E0] to-[#000851] w-full h-screen">
+        Precision Animations
       </section>
-      <section className="stack-section text-6xl flex items-center justify-center bg-green-800 w-full h-screen">
-        Last Page
+      <section className="stack-section text-4xl md:text-6xl  font-semibold flex items-center justify-center bg-gradient-to-r from-[#ff4e50] to-[#f9d423] w-full h-screen">
+        Thank You for Scrolling
       </section>
     </div>
   );
